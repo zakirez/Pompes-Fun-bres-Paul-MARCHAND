@@ -1,0 +1,13 @@
+POMPES FUNÈBRES PAUL MARCHAND — MAQUETTE MULTIPAGE
+
+Ouvrir index.html dans Chrome ou déposer tous les fichiers et le dossier assets sur un hébergement statique. Conserver les chemins relatifs.
+
+Le logo fourni est inclus sans modification. Le panorama a été généré spécifiquement pour le projet. Les textures végétales sont des recadrages de la référence fournie. Les photos de rubriques utilisent des ressources officielles du site Marchand, avec une solution de secours locale si elles ne sont pas disponibles. Elles ne constituent pas un catalogue ou une représentation garantie des locaux.
+
+Les avis affichés sont une sélection d'avis publiés sur le site officiel, attribués à Enaos et non à Google. Les chiffres par thème non vérifiés ont été omis. Les compteurs écologiques sont les chiffres déclarés par l'entreprise (1592 arbres, 306939 kg CO2), relevés sur la page d'accueil et la page Éco-acteur.
+
+Avant publication : récupérer la documentation générale avec les prix réels ; héberger localement le PDF de la notice si souhaité ; importer les textes juridiques originaux sans les modifier ; connecter le service d'avis de décès et l'espace famille ainsi que les commandes. Le formulaire prépare un courriel (pas d'envoi serveur). Pas de paiement ou d'identification simulés. Vérifier droits d'utilisation des images, chiffres et avis actualisés, coordonnées, conformité et rendu en situation réelle. La page des tarifs n'est pas une grille tarifaire complète.
+
+Sources : https://www.pf-marchand.fr/ ; https://www.pf-marchand.fr/EcoActeur.aspx ; https://www.pf-marchand.fr/Avis.aspx ; https://www.enaos.net/Commun/PDF/009/Notice_information.pdf
+
+V2 : quatre panoramas locaux WebP de 2172 x 724 px ; menu sticky sur toutes les pages. Les images illustratives restent distinctes des photographies réelles des établissements.
